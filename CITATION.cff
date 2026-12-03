@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset in your research, please cite it as below."
+authors:
+  - name: "Bandi Hanwitha"
+title: "PV-Battery Microgrid State Estimation Under Missing Telemetry"
+version: 1.0.0
+date-released: 2026-11-06
+url: "https://github.com/hanwithabandi-droid/pv-battery-microgrid-state-estimation-under-missing-telemetry"
+keywords:
+  - "state estimation"
+  - "conformal prediction"
+  - "microgrid"
+  - "renewable energy"
+  - "battery energy storage"
+  - "telemetry faults"
